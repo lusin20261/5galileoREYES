@@ -11,7 +11,7 @@ while True:
     print("4.simplificar")
     print("5.salir")
     print("- - - - - - - - - - - - - - - - - -")
-    opcion =("elige una opcion")
+    opcion =input("elige una opcion")
 
     if opcion =="1":
         num1 = input("ingrese el primer numero")
@@ -32,17 +32,17 @@ while True:
         num2 = int(num2)
         print("la repuesta de la multiplicacion es",num1*num2)
     elif opcion =="4":
-       num1 = input("ingrese el primer numero")
+        num1     = input("ingrese el primer numero")
         num1 = int(num1)
         num2 = input("ingrese el segundo numero")
         num2 = int(num2)
         print("la repuesta de la simplificasion es",num1**num2)
     elif opcion =="5":
-       print("!gracias por usar mi calculadora¡")
-       break
+        print("!gracias por usar mi calculadora¡")
+        break
 
     else:
-       print("opcion incorrecta intenta nuevamente")
+        print("opcion incorrecta intenta nuevamente")
 
 
     print("================================")
